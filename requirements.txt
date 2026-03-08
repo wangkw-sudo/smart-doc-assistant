@@ -1,0 +1,57 @@
+# 核心依赖
+python-dotenv==1.0.0
+gradio==4.24.0
+numpy==1.26.4
+pandas==2.2.0
+
+# RAG相关
+langchain==0.1.20
+langchain-community==0.0.38
+sentence-transformers==2.2.2
+qdrant-client==1.7.0
+
+# PDF处理
+pypdf==4.0.2
+pdfplumber==0.10.3
+
+# LLM相关
+openai==1.14.0
+
+# LoRA微调相关
+torch>=2.0.0
+transformers>=4.35.0
+peft>=0.7.0
+datasets>=2.14.0
+accelerate>=0.24.0
+bitsandbytes>=0.41.0
+
+
+
+
+
+
+# openai>=1.0.0
+# qdrant-client>=1.6.0
+# gradio>=4.0.0
+# markitdown>=0.0.1
+# langdetect
+# pydantic>=2.0.0
+# sentence-transformers
+# numpy
+# spacy
+# networkx
+# scikit-learn
+# torch
+# transformers
+# requests
+
+# openai>=1.0.0
+# qdrant-client>=1.6.0
+# gradio>=4.0.0
+# markitdown      <-- 注意：这是一个较新的库，确保能 pip install 到
+# langdetect
+# pydantic>=2.0.0
+# sentence-transformers
+# numpy
+# spacy           <-- semantic.py 中可能用到了 nlp 模型
+# networkx        <-- semantic.py 中可能用到了图算法
